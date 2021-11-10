@@ -9,6 +9,12 @@ The beta is limited to 20 users. If you would like to invite friends or colleagu
 
 You should have received an email asking you to provide your GitHub account and your Codiga account should have the Coding Assistant activated. If not, please send us an email at `coding-assistant-beta-private@codiga.io`.
 
+# Getting help
+
+You can join our Slack channel #coding-assistant-beta on Slack. Use this [invitation link](https://join.slack.com/t/codeinspector/shared_invite/enQtNzQ0MTk0OTIxNTU4LWY0MTUxNTE3MDY0M2MyZmE0ODFhNTkwN2JmNjliMzYxMDc1MDA2MmVjMzE3ZWU0ZTY5NzBjMjExZWNhMTIzN2Q) to join our Slack community. 
+
+If you want to ask a question in private, you can email `coding-assistant-beta-private@codiga.io` directly and we will answer.
+
 
 # Documentation
  - [General documentation](https://doc.codiga.io/docs/coding-assistant/coding-assistant-getting-started/)
