@@ -1,5 +1,10 @@
 **Note**: This page is dedicated to the participants of the Coding Assistant beta.
 
+# Changelog
+
+ - 11/22/2021: beta starts, participants are emailed.
+
+
 # General information
 
 The beta is limited to 20 users. If you would like to invite friends or colleagues, please send us an email at `coding-assistant-beta-private@codiga.io`.
@@ -25,12 +30,6 @@ If you want to ask a question in private, you can email `coding-assistant-beta-p
 # Asking to invite friends and co-workers
 
 Send us a request on `coding-assistant-beta-private@codiga.io`.
-
-
-# To check
-
-Please make sure you sent your address to `coding-assistant-beta-private@codiga.io` to receive your swag.
-
 
 
 # Links
