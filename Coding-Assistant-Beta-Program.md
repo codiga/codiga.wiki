@@ -17,6 +17,10 @@ The beta is limited to 20 users. If you would like to invite friends or colleagu
 
 You should have received an email asking you to provide your GitHub account and your Codiga account should have the Coding Assistant activated. If not, please send us an email at `coding-assistant-beta-private@codiga.io`.
 
+# Inviting friends
+
+The beta is normally limited to 20 users. If you would like to invite a friend, send us an email to `coding-assistant-beta-private@codiga.io`.
+
 # Usage
 
 ## VS Code
