@@ -35,6 +35,8 @@ If you want to ask a question in private, you can email `coding-assistant-beta-p
 
 You can download the [plugin here](https://marketplace.visualstudio.com/items?itemName=codiga.vscode-plugin). Documentation can be [found here](https://doc.codiga.io/docs/coding-assistant/coding-assistant-jetbrains/)
 
+There is a [demo video](https://youtu.be/M7RGwVBkeTk) about how to use the coding assistant.
+
 ### Use a recipe
 
 Enter `command + shit + c` and enter your intention (e.g. `read CSV file`).
@@ -51,6 +53,7 @@ Enter `command + shit + c` and enter your intention (e.g. `read CSV file`).
 
 You can download the [plugin here](https://plugins.jetbrains.com/plugin/17969-codiga). Documentation can be [found here](https://doc.codiga.io/docs/coding-assistant/coding-assistant-vscode/).
 
+There is a [demo video](https://youtu.be/BkuIJMN0jHQ) about how to use the coding assistant.
 
 ### Use a recipe
 
@@ -74,6 +77,7 @@ Select the code that matches your intent.
 
 You can download the [plugin here](https://chrome.google.com/webstore/detail/codiga/dbkhkhonmelajjempmoadocgneoadjge). Documentation can be [found here](https://doc.codiga.io/docs/coding-assistant/coding-assistant-chrome/)
 
+There is a [demo video](https://youtu.be/4UKUm44odlg) about how to use it
 
 ### Create a recipe
 
