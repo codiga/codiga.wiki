@@ -21,6 +21,12 @@ You should have received an email asking you to provide your GitHub account and 
 
 The beta is normally limited to 20 users. If you would like to invite a friend, send us an email to `coding-assistant-beta-private@codiga.io`.
 
+# Support & Help
+
+You can join our Slack channel `#coding-assistant-beta` on Slack. Use this [invitation link](https://join.slack.com/t/codeinspector/shared_invite/enQtNzQ0MTk0OTIxNTU4LWY0MTUxNTE3MDY0M2MyZmE0ODFhNTkwN2JmNjliMzYxMDc1MDA2MmVjMzE3ZWU0ZTY5NzBjMjExZWNhMTIzN2Q) to join our Slack community.
+
+If you want to ask a question in private, you can email `coding-assistant-beta-private@codiga.io` directly and we will answer.
+
 # Usage
 
 ## VS Code
@@ -72,13 +78,6 @@ You can download the [plugin here](https://chrome.google.com/webstore/detail/cod
 Select the code you would like to import as a recipe in your browser, click right and select the menu option "Create Codiga Recipe".
 
 ![](https://doc.codiga.io/img/coding-assistant/chrome-create-recipe.gif)
-
-
-# Getting help
-
-You can join our Slack channel #coding-assistant-beta on Slack. Use this [invitation link](https://join.slack.com/t/codeinspector/shared_invite/enQtNzQ0MTk0OTIxNTU4LWY0MTUxNTE3MDY0M2MyZmE0ODFhNTkwN2JmNjliMzYxMDc1MDA2MmVjMzE3ZWU0ZTY5NzBjMjExZWNhMTIzN2Q) to join our Slack community. 
-
-If you want to ask a question in private, you can email `coding-assistant-beta-private@codiga.io` directly and we will answer.
 
 
 # Documentation
