@@ -2,7 +2,9 @@
 
 # Changelog
 
- - 11/22/2021: beta starts, participants are emailed.
+ - 11/29/2021: beta starts, participants are emailed.
+ - 12/03/2021: first survey feedback is sent
+ - 12/10/2021: second survey feedback is sent
 
 
 # General information
@@ -13,6 +15,18 @@ The beta is limited to 20 users. If you would like to invite friends or colleagu
 # Access to the beta
 
 You should have received an email asking you to provide your GitHub account and your Codiga account should have the Coding Assistant activated. If not, please send us an email at `coding-assistant-beta-private@codiga.io`.
+
+# Downloading the plugin
+
+## VS Code
+
+You can download the plugin here. Documentation can be [found here](https://doc.codiga.io/docs/coding-assistant/coding-assistant-jetbrains/)
+
+
+## JetBrains (IntelliJ, PyCharm, etc)
+
+You can download the plugin here. Documentation can be [found here](https://doc.codiga.io/docs/coding-assistant/coding-assistant-vscode/).
+
 
 # Getting help
 
