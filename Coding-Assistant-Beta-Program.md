@@ -17,11 +17,22 @@ The beta is limited to 20 users. If you would like to invite friends or colleagu
 
 You should have received an email asking you to provide your GitHub account and your Codiga account should have the Coding Assistant activated. If not, please send us an email at `coding-assistant-beta-private@codiga.io`.
 
-# How to use
+# Usage
 
 ## VS Code
 
 You can download the [plugin here](https://marketplace.visualstudio.com/items?itemName=codiga.vscode-plugin). Documentation can be [found here](https://doc.codiga.io/docs/coding-assistant/coding-assistant-jetbrains/)
+
+### Use a recipe
+
+Enter `command + shit + c` and enter your intention (e.g. `read CSV file`).
+
+![](https://doc.codiga.io/img/coding-assistant/vscode-use-recipe.gif)
+
+### Create a recipe
+
+ - Select the code you want to use
+ - Right-click and select "Create Recipe"
 
 
 ## JetBrains (IntelliJ, PyCharm, etc)
@@ -29,9 +40,34 @@ You can download the [plugin here](https://marketplace.visualstudio.com/items?it
 You can download the [plugin here](https://plugins.jetbrains.com/plugin/17969-codiga). Documentation can be [found here](https://doc.codiga.io/docs/coding-assistant/coding-assistant-vscode/).
 
 
+### Use a recipe
+
+Use the `Command > Codiga Assistant` menu or use the shortcut `command + alt + c` and enter your intention (e.g. `read file`).
+
+Select the code that matches your intent.
+
+
+![](https://doc.codiga.io/img/coding-assistant/jetbrains-use-recipe.gif)
+
+
+### Create a recipe
+
+ - Select the code you want to use
+ - Right-click and select "Create Recipe"
+
+![](https://doc.codiga.io/img/coding-assistant/jetbrains-create-recipe.gif)
+
+
 ## Chrome
 
 You can download the [plugin here](https://chrome.google.com/webstore/detail/codiga/dbkhkhonmelajjempmoadocgneoadjge). Documentation can be [found here](https://doc.codiga.io/docs/coding-assistant/coding-assistant-chrome/)
+
+
+### Create a recipe
+
+Select the code you would like to import as a recipe in your browser, click right and select the menu option "Create Codiga Recipe".
+
+![](https://doc.codiga.io/img/coding-assistant/chrome-create-recipe.gif)
 
 
 # Getting help
