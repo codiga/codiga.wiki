@@ -1,6 +1,6 @@
 **Note**: This page is dedicated to the participants of the Coding Assistant beta.
 
-![](https://imgflip.com/i/5vsel2)
+![](https://i.imgflip.com/5vsel2.jpg)
 
 # Changelog
 
