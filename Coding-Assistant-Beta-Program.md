@@ -1,5 +1,7 @@
 **Note**: This page is dedicated to the participants of the Coding Assistant beta.
 
+![](https://imgflip.com/i/5vsel2)
+
 # Changelog
 
  - 11/29/2021: beta starts, participants are emailed.
