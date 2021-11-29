@@ -4,6 +4,10 @@
 
 # Changelog
 
+ - 11/29/2021: beta starts! 🚀
+
+# Timeline
+
  - 11/29/2021: beta starts, participants are emailed.
  - 12/03/2021: first survey feedback is sent
  - 12/10/2021: second survey feedback is sent
