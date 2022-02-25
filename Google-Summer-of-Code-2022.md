@@ -48,6 +48,33 @@ Have a working plugin for either Sublime Text or NeoVim. The plugin should be ab
 
 Hard
 
+### Reusable code libraries/snippets for frontend developers
+
+#### Description
+
+Codiga is a platform that helps developers share reusable code snippets. The platform has thousands of code snippets today but is lacking great reusable code blocks for frontend developers. The goal of this project is to write libraries of reusable code snippets for frontend developers and target at least 2 major frontend frameworks.
+
+#### Expected Outcomes
+
+Deliver a set of 200 open-source reusable code blocks that can be imported by any developers working with JavaScript/TypeScript and using major frontend frameworks.
+
+#### Skills required/preferred
+
+ - JavaScript and TypeScript experience
+ - Experience with at least two of these frameworks: Angular, React, NextJs, Remix
+
+#### Possible Mentors
+
+[Jose Romero](https://www.linkedin.com/in/%F0%9F%92%BB-jose-romero-02003011a/)
+
+#### Project Size
+
+175 hours
+
+#### Difficulty
+
+Easy
+
 
 ### Add support for inserting snippets in online code editors with our Chrome extension
 
