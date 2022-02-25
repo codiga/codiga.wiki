@@ -16,17 +16,70 @@ We encourage you to participate in the following projects
 
 ### Support new editors: support of the Coding Assistant for neovim, Sublime Text, etc.
 
-Codiga currently works for VS Code and JeteBrains. We would like to support more editors such as Neovim or Sublime Text and support the following ideas
+#### Description
+
+Codiga currently works for VS Code and JetBrains. We would like to support more editors such as Neovim or Sublime Text and support the following ideas
 
  - Snippet search and insert: search and insert snippets within another code editor
  - Create and share snippets: create and share snippets with the Codiga community from a new IDE
 
+#### Expected Outcomes
 
-### Add support for inserting snippets in online code editors with our Chrome PlugIn
+Have a working plugin for either Sublime Text or NeoVim. The plugin should be able to support at least three features
+
+ - quick insert of snippet in the IDE using shortcuts
+ - search of recipes in the IDE
+ - list of all recipe with all shortcuts
+
+#### Skills required/preferred
+
+ - Sublime Text plugin: Python
+ - Neovim Plugin: Lua and Rust
+
+#### Possible Mentors
+
+[Julien Delange](https://www.linkedin.com/in/juli1/)
+
+#### Project Size
+
+350 hours
+
+#### Difficulty
+
+Hard
+
+
+### Add support for inserting snippets in online code editors with our Chrome extension
+
+#### Description
 
 Our current Google extension only supports snippets creation. We would like to support snippet insertion in online code editors such as GitHub, GitLab, Bitbucket, or replit. Adding support for snippet insertion helps developers find reusable code from their online IDE and be more efficient by searching and re-using great code snippets in their projects.
 
+
+#### Expected Outcomes
+
+Be able to insert a snippet in any textarea and also [CodeMirror instances](https://codemirror.net/) using Chrome. The user can input text in a textarea and the plugin suggests snippets based on the user inputs.
+
+#### Skills required
+
+ - Required: TypeScript, a good understanding of the DOM
+ - Bonus point if you have experience working on Chrome extensions.
+
+#### Possible Mentors
+
+[Jose Romero](https://www.linkedin.com/in/%F0%9F%92%BB-jose-romero-02003011a/)
+
+#### Project Size
+
+175 hours
+
+#### Difficulty
+
+Medium
+
 ### Online Code Analysis using snippets
+
+#### Description
 
 Users can define their own snippets (either public or private) with their teams. We can use these snippets to define the "good coding practices" and what team should be using in their codebase. We can develop an algorithm to detect if a developer is correctly using a snippet or missing any critical information.
 
@@ -45,6 +98,31 @@ with open("myfile.txt"):
 ```
 
 we can then detect the second argument is missing and warn the user they may have missed one argument.
+
+
+#### Expected Outcomes
+
+Have a working version of the analyzer for either TypeScript or Python. The program should be written in such a way that it produces a list of errors based on the input code and the reference code.
+
+The result should only support one language.
+
+#### Skills required
+
+ - Good understanding of program analysis: what is static analysis, what is an AST, etc.
+ - Knowledge in parser, lexer, syntax analysis
+ - Prior experience with parser such as ANTLR.
+
+#### Possible Mentors
+
+[Julien Delange](https://www.linkedin.com/in/juli1/)
+
+#### Project Size
+
+350 hours
+
+#### Difficulty
+
+Hard
 
 ## How to write a good proposal
 
